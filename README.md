@@ -1,5 +1,7 @@
 # AC Commit
 
+[![CI](https://github.com/moon-drakon/ac-commit/actions/workflows/ci.yml/badge.svg)](https://github.com/moon-drakon/ac-commit/actions/workflows/ci.yml)
+
 AC Commit is a Chrome and Edge extension. It turns every accepted solution on Codeforces,
 LeetCode, and CodeChef into a commit in your GitHub repo. Each commit is dated at the time
 of the AC, so your contribution graph shows when you solved each problem.
@@ -83,7 +85,7 @@ npm test
 
 25 tests cover language mapping, the README tables, folders, git blob ids, the GitHub commit
 retry, empty-repo setup, the sync pass, and the service worker with a fake `chrome` API.
-There are no dependencies to install.
+There are no dependencies to install. GitHub Actions runs the tests on each push.
 
 ```bash
 GITHUB_TOKEN=<token> CF_HANDLE=<handle> CC_HANDLE=<handle> npm run live
